@@ -1,0 +1,22 @@
+/* Editing surface for the lightweight Vidro Player. */
+#vp-editor[hidden]{display:none!important}
+#vp-editor{position:fixed;inset:0;z-index:120;display:flex;justify-content:center;align-items:center;padding:16px;background:rgba(6,5,9,.77);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:#fff;}
+#vp-editor .vp-card{position:relative;width:min(410px,100%);max-height:calc(100dvh - 32px);overflow:auto;border:1px solid rgba(255,255,255,.33);border-radius:28px;padding:20px;background:linear-gradient(155deg,rgba(107,93,116,.95),rgba(28,22,34,.97));box-shadow:inset 0 1px rgba(255,255,255,.4),0 22px 65px #000a;}
+#vp-editor .vp-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:15px}
+#vp-editor h2{font-size:19px;line-height:1.25;margin:0;font-weight:700}
+#vp-editor button{font:inherit;cursor:pointer;color:white;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.12);border-radius:15px;padding:11px 14px;min-height:42px}
+#vp-editor button:focus-visible,#vp-editor input:focus-visible{outline:2px solid #f5c9ff;outline-offset:2px}
+#vp-editor .vp-close{width:42px;padding:0;font-size:24px}
+#vp-editor .vp-preview{width:min(240px,58vw);aspect-ratio:1;margin:0 auto 12px;border-radius:19px;overflow:hidden;border:1px solid #ffffff77;box-shadow:0 12px 30px #0007}
+#vp-editor canvas{display:block;width:100%;height:100%;touch-action:none}
+#vp-editor label{display:grid;gap:5px;font-size:12px;font-weight:600;color:#e9e0ed;margin-top:10px}
+#vp-editor input[type=text]{width:100%;min-width:0;color:#fff;padding:12px;background:#0c0b13a3;border:1px solid #ffffff4d;border-radius:12px;font:inherit;min-height:44px}
+#vp-editor input[type=range]{width:100%;accent-color:#e9b9fc}
+#vp-editor .vp-adjust{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#vp-editor .vp-buttons{display:flex;gap:9px;margin-top:17px}
+#vp-editor .vp-buttons button{flex:1;font-weight:700}
+#vp-editor .vp-save{background:linear-gradient(110deg,#a85fcb,#7d398e);border-color:#e6b7ff}
+#vp-editor .vp-hint{font-size:11px;opacity:.77;text-align:center;margin:8px 0}
+#vp-editor .vp-error{color:#ffd3da;min-height:12px;font-size:12px}
+#vp-editor [hidden]{display:none!important}
+@media(max-height:700px){#vp-editor{align-items:flex-start;padding:8px}#vp-editor .vp-card{max-height:calc(100dvh - 16px);padding:13px 16px;border-radius:20px}#vp-editor .vp-preview{width:min(180px,40vw)}#vp-editor label{margin-top:7px}}
