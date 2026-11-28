@@ -1,0 +1,9 @@
+{
+  "appId": "com.vidroplayer.mobile",
+  "appName": "Vidro Player",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false
+  }
+}
